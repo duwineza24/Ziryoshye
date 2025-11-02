@@ -1,0 +1,107 @@
+.register-form {
+  background-color: #ffffff;
+  border: 1px solid #2d3033;
+  border-radius: 12px;
+  padding: 40px 50px;
+  width: 100%;
+  max-width: 400px;
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.25);
+  transition: all 0.3s ease;
+}
+
+.register-form h2 {
+  text-align: center;
+  margin-bottom: 30px;
+  color: #0c0b0b;
+  font-weight: 600;
+}
+
+.register-form div {
+  margin-bottom: 18px;
+}
+
+.register-form label {
+  display: block;
+  font-size: 0.9rem;
+  margin-bottom: 6px;
+  color: #020202;
+}
+
+.register-form input {
+  width: 100%;
+  padding: 10px 14px;
+  background: #2a2e31;
+  border: 1px solid #393d41;
+  border-radius: 6px;
+  color: #e0e0e0;
+  font-size: 0.95rem;
+  transition: all 0.3s ease;
+}
+
+.register-form input:focus {
+  border-color: #6d7580;
+  background: #303437;
+  box-shadow: 0 0 0 2px rgba(109, 117, 128, 0.2);
+}
+
+button {
+  width: 100%;
+  padding: 12px;
+  background: linear-gradient(135deg, #3b3f46, #2a2d31);
+  color: #f4f4f4;
+  border: 1px solid #444;
+  border-radius: 8px;
+  cursor: pointer;
+  font-weight: 500;
+  transition: all 0.3s ease;
+}
+
+button:hover {
+  background: linear-gradient(135deg, #464b52, #313437);
+  transform: translateY(-2px);
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.3);
+}
+
+.form-message {
+  text-align: center;
+  font-size: 0.9rem;
+  color: #b0bec5;
+  margin-bottom: 10px;
+  animation: fadeIn 0.4s ease;
+}
+
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+  }
+  to {
+    opacity: 1;
+  }
+}
+
+.nav {
+  text-align: center;
+  margin-top: 20px;
+}
+
+.nav a {
+  color: #000000;
+  text-decoration: none;
+  font-size: 0.9rem;
+  transition: color 0.3s ease;
+  cursor: pointer;
+}
+
+.nav a:hover {
+  color: #cfd8dc;
+}
+
+@media (max-width: 480px) {
+  .register-form {
+    padding: 30px 25px;
+  }
+
+  .register-form h2 {
+    font-size: 1.6rem;
+  }
+}
